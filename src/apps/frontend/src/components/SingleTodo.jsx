@@ -20,7 +20,7 @@ const SingleTodo = ({todo}) => {
     }
 
   return (
-    <div className=' mt-4 flex justify-between items-center bg-zinc-800 px-4 py-2 rounded mx-20'>
+    <div className=' mt-4 flex justify-between items-center bg-zinc-700/80 px-4 py-2 rounded mx-20'>
       
               <input type="text"  
                 onChange={handleChange}

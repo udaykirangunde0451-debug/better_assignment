@@ -26,7 +26,7 @@ const AddTodo = () => {
     onSubmit={addTodoHandler}>
 
         <input type="text"
-        className=' bg-gray-800 rounded border border-gray-700 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-900 text-base outline-none text-gray-100 py-1 px-3 leading-8 transition-colors duration-200 ease-in-out w-full'
+        className=' rounded border border-gray-700 focus:border-[#c18a00] focus:ring-2 focus:ring-[#c18a00]  outline-nonepy-1 px-3 py-2 leading-8 transition-colors duration-200 ease-in-out w-full bg-[#c18a00] text-black placeholder:text-black text-lg font-medium'
         placeholder='Enter a Todo...'
         value={todo}
         onChange={(e)=> {
@@ -34,7 +34,7 @@ const AddTodo = () => {
         }} />
 
         <button type='submit'
-        className=' text-white bg-indigo-500 border-0 py-2 w-[20%] rounded-md hover:bg-indigo-600 active:bg-indigo-700 active:scale-95'>
+        className=' bg-[#c18a00] border-0 py-2 w-[20%] rounded-md hover:bg-[#664900]  active:bg-indigo-700 active:scale-95 text-black hover:text-white font-medium'>
             Add Todo
         </button>
 

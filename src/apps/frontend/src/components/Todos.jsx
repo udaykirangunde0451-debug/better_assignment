@@ -9,7 +9,7 @@ const Todos = () => {
 
     if( todos.length === 0 ){
         return <div className="mt-10 text-center text-2xl text-white">
-            You have Completed your all Todos
+            No task pending !
         </div>
     }
 
