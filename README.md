@@ -1,3 +1,5 @@
+# Live url for better assignment : https://unique-rolypoly-9c8bd3.netlify.app/
+
 # Flask React Template
 
 Boilerplate project for Flask, React & MongoDB based projects. This README documents the steps necessary to get the application up and running, and various components of the application.
